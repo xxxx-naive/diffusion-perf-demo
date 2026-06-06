@@ -1,0 +1,53 @@
+{
+  "experiment": {
+    "batch_size": 1,
+    "dtype": "bf16",
+    "model_id": "/home/xyf25/.cache/modelscope/hub/models/AI-ModelScope/stable-diffusion-v1-5",
+    "model_path_exists": true,
+    "resolution": "512x512",
+    "steps": 120
+  },
+  "packages": {
+    "accelerate": "1.13.0",
+    "diffusers": "0.38.0",
+    "peft": "0.19.1",
+    "safetensors": "0.8.0rc1",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "transformers": "5.10.1",
+    "xformers": "not installed"
+  },
+  "python": {
+    "executable": "/home/xyf25/miniconda3/envs/diff2/bin/python",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.31",
+    "version": "3.10.20 (main, Mar 11 2026, 17:46:40) [GCC 14.3.0]",
+    "version_info": {
+      "major": 3,
+      "micro": 20,
+      "minor": 10
+    }
+  },
+  "tools": {
+    "nsys": {
+      "available": true,
+      "path": "/home/xyf25/nsight-systems-2026.3.1/target-linux-x64/nsys"
+    }
+  },
+  "torch": {
+    "available": true,
+    "cuda_available": true,
+    "cuda_version": "12.8",
+    "cudnn_version": 91900,
+    "devices": [
+      {
+        "compute_capability": "8.0",
+        "index": 0,
+        "multi_processor_count": 108,
+        "name": "NVIDIA A100-SXM4-80GB",
+        "total_memory_gb": 79.25
+      }
+    ],
+    "driver_visible_device_count": 1,
+    "version": "2.11.0+cu128"
+  }
+}

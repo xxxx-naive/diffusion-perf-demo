@@ -1,0 +1,26 @@
+{
+  "repo": "cyberagent/crello",
+  "revision": "main",
+  "local_dir": "/data2/xyf25/datasets/crello_4train_1val",
+  "selected_files": [
+    "data/train-00000-of-00031.parquet",
+    "data/train-00001-of-00031.parquet",
+    "data/train-00002-of-00031.parquet",
+    "data/train-00003-of-00031.parquet",
+    "data/validation-00000-of-00003.parquet"
+  ],
+  "expected_bytes_from_hub_metadata": 2512548332,
+  "elapsed_s": 226.35606782138348,
+  "mib_per_s_from_expected": 10.585767971762776,
+  "timestamp_utc": "20260605T094830Z",
+  "env": {
+    "python": "3.10.20",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.31",
+    "huggingface_hub": "1.17.0",
+    "datasets": "not_importable: No module named 'datasets'",
+    "torch": "2.11.0+cu128",
+    "torch_cuda": "12.8",
+    "cuda_device_count": 6,
+    "gpu_name": "NVIDIA A100-SXM4-80GB"
+  }
+}

@@ -1,0 +1,9 @@
+# Install PyTorch separately with the CUDA build that matches this machine.
+diffusers
+transformers
+accelerate
+peft
+safetensors
+numpy
+pillow
+tqdm

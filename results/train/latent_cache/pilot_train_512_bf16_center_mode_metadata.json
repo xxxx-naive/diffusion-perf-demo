@@ -1,0 +1,28 @@
+{
+  "cache_dtype": "bf16",
+  "center_crop": true,
+  "created_utc": "20260605T160210Z",
+  "elapsed_s": 5.540984565392137,
+  "encode_dtype": "bf16",
+  "examples_s": 46.20117543710985,
+  "image_interpolation_mode": "lanczos",
+  "input_ids_file": "data/crello_latents/pilot_train_512_bf16_center_mode/input_ids.pt",
+  "input_ids_shape": [
+    256,
+    77
+  ],
+  "latent_stat": "mode",
+  "latents_file": "data/crello_latents/pilot_train_512_bf16_center_mode/latents.pt",
+  "latents_shape": [
+    256,
+    4,
+    64,
+    64
+  ],
+  "model_id": "/home/xyf25/.cache/modelscope/hub/models/AI-ModelScope/stable-diffusion-v1-5",
+  "num_examples": 256,
+  "random_flip": false,
+  "resolution": 512,
+  "train_data_dir": "data/crello_lora/pilot/train",
+  "vae_scaling_factor": 0.18215
+}

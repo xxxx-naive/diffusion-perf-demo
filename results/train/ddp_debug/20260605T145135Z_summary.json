@@ -1,0 +1,46 @@
+{
+  "cases": [
+    {
+      "backend": "gloo",
+      "case_id": "gloo_cpu",
+      "cuda_visible_devices": "NA",
+      "elapsed_s": 4.023239314556122,
+      "env_overrides": {},
+      "log_path": "results/train/ddp_debug/20260605T145135Z_gloo_cpu.log",
+      "returncode": 0,
+      "status": "pass"
+    },
+    {
+      "backend": "nccl",
+      "case_id": "nccl_default",
+      "cuda_visible_devices": "0,1",
+      "elapsed_s": 4.925945561379194,
+      "env_overrides": {
+        "NCCL_DEBUG": "INFO",
+        "NCCL_DEBUG_SUBSYS": "INIT,COLL,ENV",
+        "TORCH_DISTRIBUTED_DEBUG": "DETAIL"
+      },
+      "log_path": "results/train/ddp_debug/20260605T145135Z_nccl_default.log",
+      "returncode": 1,
+      "status": "fail"
+    },
+    {
+      "backend": "nccl",
+      "case_id": "nccl_ib_disabled",
+      "cuda_visible_devices": "0,1",
+      "elapsed_s": 6.079945415258408,
+      "env_overrides": {
+        "NCCL_DEBUG": "INFO",
+        "NCCL_DEBUG_SUBSYS": "INIT,COLL,ENV",
+        "NCCL_IB_DISABLE": "1",
+        "TORCH_DISTRIBUTED_DEBUG": "DETAIL"
+      },
+      "log_path": "results/train/ddp_debug/20260605T145135Z_nccl_ib_disabled.log",
+      "returncode": 0,
+      "status": "pass"
+    }
+  ],
+  "num_processes": 2,
+  "python_bin": "/home/xyf25/miniconda3/envs/diff2/bin/python",
+  "run_id": "20260605T145135Z"
+}

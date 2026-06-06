@@ -1,0 +1,7 @@
+# Extra dependencies for Part B LoRA training and Crello parquet preparation.
+# Keep these separate from requirements.txt so the inference demo stays light.
+--extra-index-url https://download.pytorch.org/whl/cu128
+datasets
+pyarrow
+pandas
+torchvision==0.26.0+cu128

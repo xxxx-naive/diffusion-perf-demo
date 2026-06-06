@@ -1,0 +1,40 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local environments and secrets
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Local datasets, latent caches, and downloaded model artifacts
+/data/*
+!/data/README.md
+
+# Training checkpoints, LoRA weights, and other run outputs
+/outputs/*
+!/outputs/README.md
+
+# Profiler traces are often large. Keep generated summaries under results/.
+/traces/*
+!/traces/README.md
+*.nsys-rep
+*.qdrep
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Keep raw CSV/JSON/Markdown metrics in results, but skip verbose media/logs.
+/results/**/*.log
+/results/**/*.png
+!/results/infer/images/scheduler_ablation/*_run000_*.png
+!/results/train/images/lora_comparison_grid.png
+
+# Common local scratch files
+t

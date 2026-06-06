@@ -1,0 +1,8 @@
+{
+  "batches": 64,
+  "config_id": "base_before_lora",
+  "lora_dir": "",
+  "mean_loss": 0.0714834894388332,
+  "output_csv": "results/train/eval/lora_validation_loss.csv",
+  "rows": 64
+}

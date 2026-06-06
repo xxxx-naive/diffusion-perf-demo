@@ -1,0 +1,1084 @@
+{
+  "data_dir": "/data2/xyf25/datasets/crello_full/data",
+  "dataset_root": "/data2/xyf25/datasets/crello_full",
+  "sample_rows": [
+    {
+      "angle": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          }
+        ],
+        "type": "list"
+      },
+      "canvas_height": {
+        "type": "int",
+        "value": "1080"
+      },
+      "canvas_width": {
+        "type": "int",
+        "value": "1080"
+      },
+      "capitalize": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "bool",
+            "value": "False"
+          },
+          {
+            "type": "bool",
+            "value": "False"
+          },
+          {
+            "type": "bool",
+            "value": "False"
+          }
+        ],
+        "type": "list"
+      },
+      "category": {
+        "type": "int",
+        "value": "5"
+      },
+      "cluster_index": {
+        "type": "int",
+        "value": "2"
+      },
+      "color": {
+        "len": 8,
+        "preview": [
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "str",
+                "value": "rgba(230, 231, 232, 1)"
+              }
+            ],
+            "type": "list"
+          },
+          {
+            "len": 8,
+            "preview": [
+              {
+                "type": "str",
+                "value": "rgba(156, 214, 199, 1)"
+              },
+              {
+                "type": "str",
+                "value": "rgba(241, 86, 73, 1)"
+              },
+              {
+                "type": "str",
+                "value": "rgba(246, 162, 174, 1)"
+              }
+            ],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "str",
+                "value": "rgba(255, 255, 255, 1)"
+              }
+            ],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          }
+        ],
+        "type": "list"
+      },
+      "font_bold": {
+        "len": 8,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font_italic": {
+        "len": 8,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font_size": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          }
+        ],
+        "type": "list"
+      },
+      "format": {
+        "type": "int",
+        "value": "7"
+      },
+      "group": {
+        "type": "int",
+        "value": "3"
+      },
+      "height": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1080.0"
+          },
+          {
+            "type": "float",
+            "value": "828.0"
+          },
+          {
+            "type": "float",
+            "value": "370.0"
+          }
+        ],
+        "type": "list"
+      },
+      "id": {
+        "type": "str",
+        "value": "589b107395a7a863ddcc47d8"
+      },
+      "image": {
+        "len": 8,
+        "preview": [
+          {
+            "bytes": {
+              "bytes": 6520,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          },
+          {
+            "bytes": {
+              "bytes": 519001,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          },
+          {
+            "bytes": {
+              "bytes": 1770,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          }
+        ],
+        "type": "list"
+      },
+      "industries": {
+        "len": 3,
+        "preview": [
+          {
+            "type": "int",
+            "value": "7"
+          },
+          {
+            "type": "int",
+            "value": "5"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          }
+        ],
+        "type": "list"
+      },
+      "keywords": {
+        "len": 16,
+        "preview": [
+          {
+            "type": "str",
+            "value": "art"
+          },
+          {
+            "type": "str",
+            "value": "blue"
+          },
+          {
+            "type": "str",
+            "value": "bright"
+          }
+        ],
+        "type": "list"
+      },
+      "left": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "52.0"
+          },
+          {
+            "type": "float",
+            "value": "214.0"
+          }
+        ],
+        "type": "list"
+      },
+      "length": {
+        "type": "int",
+        "value": "8"
+      },
+      "letter_spacing": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          }
+        ],
+        "type": "list"
+      },
+      "line_height": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          }
+        ],
+        "type": "list"
+      },
+      "opacity": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.7300000190734863"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          }
+        ],
+        "type": "list"
+      },
+      "preview": {
+        "bytes": {
+          "bytes": 470240,
+          "type": "bytes"
+        },
+        "path": {
+          "type": "str",
+          "value": "jpeg"
+        }
+      },
+      "suitability": {
+        "len": 0,
+        "preview": [],
+        "type": "list"
+      },
+      "text": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "str",
+            "value": ""
+          },
+          {
+            "type": "str",
+            "value": ""
+          },
+          {
+            "type": "str",
+            "value": ""
+          }
+        ],
+        "type": "list"
+      },
+      "text_align": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          }
+        ],
+        "type": "list"
+      },
+      "text_color": {
+        "len": 8,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "text_line": {
+        "len": 8,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "title": {
+        "type": "str",
+        "value": "Colors Inspiration Frame on Colorful Blots"
+      },
+      "top": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "122.0"
+          },
+          {
+            "type": "float",
+            "value": "355.0"
+          }
+        ],
+        "type": "list"
+      },
+      "type": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "int",
+            "value": "3"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          }
+        ],
+        "type": "list"
+      },
+      "width": {
+        "len": 8,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1080.0"
+          },
+          {
+            "type": "float",
+            "value": "982.0"
+          },
+          {
+            "type": "float",
+            "value": "651.0"
+          }
+        ],
+        "type": "list"
+      }
+    },
+    {
+      "angle": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          }
+        ],
+        "type": "list"
+      },
+      "canvas_height": {
+        "type": "int",
+        "value": "1080"
+      },
+      "canvas_width": {
+        "type": "int",
+        "value": "1920"
+      },
+      "capitalize": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "bool",
+            "value": "False"
+          },
+          {
+            "type": "bool",
+            "value": "False"
+          },
+          {
+            "type": "bool",
+            "value": "False"
+          }
+        ],
+        "type": "list"
+      },
+      "category": {
+        "type": "int",
+        "value": "21"
+      },
+      "cluster_index": {
+        "type": "int",
+        "value": "3"
+      },
+      "color": {
+        "len": 7,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "str",
+                "value": "rgba(242, 217, 214, 1)"
+              }
+            ],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "15"
+          }
+        ],
+        "type": "list"
+      },
+      "font_bold": {
+        "len": 7,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "bool",
+                "value": "False"
+              }
+            ],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font_italic": {
+        "len": 7,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "bool",
+                "value": "False"
+              }
+            ],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "font_size": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "120.0"
+          }
+        ],
+        "type": "list"
+      },
+      "format": {
+        "type": "int",
+        "value": "32"
+      },
+      "group": {
+        "type": "int",
+        "value": "2"
+      },
+      "height": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "930.2000122070312"
+          },
+          {
+            "type": "float",
+            "value": "583.0"
+          },
+          {
+            "type": "float",
+            "value": "120.0"
+          }
+        ],
+        "type": "list"
+      },
+      "id": {
+        "type": "str",
+        "value": "5ad0b10c4b568b8eec687531"
+      },
+      "image": {
+        "len": 7,
+        "preview": [
+          {
+            "bytes": {
+              "bytes": 459710,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          },
+          {
+            "bytes": {
+              "bytes": 2003,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          },
+          {
+            "bytes": {
+              "bytes": 4089,
+              "type": "bytes"
+            },
+            "path": {
+              "type": "str",
+              "value": "png"
+            }
+          }
+        ],
+        "type": "list"
+      },
+      "industries": {
+        "len": 3,
+        "preview": [
+          {
+            "type": "int",
+            "value": "1"
+          },
+          {
+            "type": "int",
+            "value": "15"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          }
+        ],
+        "type": "list"
+      },
+      "keywords": {
+        "len": 14,
+        "preview": [
+          {
+            "type": "str",
+            "value": "adorable"
+          },
+          {
+            "type": "str",
+            "value": "baby"
+          },
+          {
+            "type": "str",
+            "value": "child"
+          }
+        ],
+        "type": "list"
+      },
+      "left": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "-2.700000047683716"
+          },
+          {
+            "type": "float",
+            "value": "1451.0"
+          },
+          {
+            "type": "float",
+            "value": "1634.9537353515625"
+          }
+        ],
+        "type": "list"
+      },
+      "length": {
+        "type": "int",
+        "value": "7"
+      },
+      "letter_spacing": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          },
+          {
+            "type": "float",
+            "value": "0.0"
+          }
+        ],
+        "type": "list"
+      },
+      "line_height": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          }
+        ],
+        "type": "list"
+      },
+      "opacity": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          },
+          {
+            "type": "float",
+            "value": "1.0"
+          }
+        ],
+        "type": "list"
+      },
+      "preview": {
+        "bytes": {
+          "bytes": 247971,
+          "type": "bytes"
+        },
+        "path": {
+          "type": "str",
+          "value": "jpeg"
+        }
+      },
+      "suitability": {
+        "len": 0,
+        "preview": [],
+        "type": "list"
+      },
+      "text": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "str",
+            "value": ""
+          },
+          {
+            "type": "str",
+            "value": ""
+          },
+          {
+            "type": "str",
+            "value": "&"
+          }
+        ],
+        "type": "list"
+      },
+      "text_align": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "1"
+          }
+        ],
+        "type": "list"
+      },
+      "text_color": {
+        "len": 7,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "str",
+                "value": "rgba(228, 243, 253, 1)"
+              }
+            ],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "text_line": {
+        "len": 7,
+        "preview": [
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 0,
+            "preview": [],
+            "type": "list"
+          },
+          {
+            "len": 1,
+            "preview": [
+              {
+                "type": "int",
+                "value": "0"
+              }
+            ],
+            "type": "list"
+          }
+        ],
+        "type": "list"
+      },
+      "title": {
+        "type": "str",
+        "value": "Cute baby sleeping"
+      },
+      "top": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "76.30000305175781"
+          },
+          {
+            "type": "float",
+            "value": "75.0"
+          },
+          {
+            "type": "float",
+            "value": "403.9916076660156"
+          }
+        ],
+        "type": "list"
+      },
+      "type": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "int",
+            "value": "2"
+          },
+          {
+            "type": "int",
+            "value": "0"
+          },
+          {
+            "type": "int",
+            "value": "1"
+          }
+        ],
+        "type": "list"
+      },
+      "width": {
+        "len": 7,
+        "preview": [
+          {
+            "type": "float",
+            "value": "1844.5"
+          },
+          {
+            "type": "float",
+            "value": "323.0"
+          },
+          {
+            "type": "float",
+            "value": "109.0"
+          }
+        ],
+        "type": "list"
+      }
+    }
+  ],
+  "schema": "id: string\nlength: int64\ngroup: int64\nformat: int64\ncanvas_width: int64\ncanvas_height: int64\ncategory: int64\ntitle: string\nsuitability: list<element: int64>\n  child 0, element: int64\nkeywords: list<element: string>\n  child 0, element: string\nindustries: list<element: int64>\n  child 0, element: int64\npreview: struct<bytes: binary, path: string>\n  child 0, bytes: binary\n  child 1, path: string\ntype: list<element: int64>\n  child 0, element: int64\nleft: list<element: float>\n  child 0, element: float\ntop: list<element: float>\n  child 0, element: float\nwidth: list<element: float>\n  child 0, element: float\nheight: list<element: float>\n  child 0, element: float\nangle: list<element: float>\n  child 0, element: float\nopacity: list<element: float>\n  child 0, element: float\ncolor: list<element: list<element: string>>\n  child 0, element: list<element: string>\n      child 0, element: string\nimage: list<element: struct<bytes: binary, path: string>>\n  child 0, element: struct<bytes: binary, path: string>\n      child 0, bytes: binary\n      child 1, path: string\ntext: list<element: string>\n  child 0, element: string\nfont: list<element: int64>\n  child 0, element: int64\nfont_size: list<element: float>\n  child 0, element: float\nfont_bold: list<element: list<element: bool>>\n  child 0, element: list<element: bool>\n      child 0, element: bool\nfont_italic: list<element: list<element: bool>>\n  child 0, element: list<element: bool>\n      child 0, element: bool\ntext_line: list<element: list<element: int64>>\n  child 0, element: list<element: int64>\n      child 0, element: int64\ntext_color: list<element: list<element: string>>\n  child 0, element: list<element: string>\n      child 0, element: string\ntext_align: list<element: int64>\n  child 0, element: int64\ncapitalize: list<element: bool>\n  child 0, element: bool\nline_height: list<element: float>\n  child 0, element: float\nletter_spacing: list<element: float>\n  child 0, element: float\ncluster_index: int64\n-- schema metadata --\nhuggingface: '{\"info\": {\"features\": {\"id\": {\"dtype\": \"string\", \"_type\": \"' + 8214",
+  "schema_source_file": "/data2/xyf25/datasets/crello_full/data/train-00000-of-00031.parquet",
+  "splits": {
+    "test": {
+      "bytes": 1551056855,
+      "file_names": [
+        "test-00000-of-00004.parquet",
+        "test-00001-of-00004.parquet",
+        "test-00002-of-00004.parquet",
+        "test-00003-of-00004.parquet"
+      ],
+      "files": 4,
+      "rows": 1971
+    },
+    "train": {
+      "bytes": 15229618857,
+      "file_names": [
+        "train-00000-of-00031.parquet",
+        "train-00001-of-00031.parquet",
+        "train-00002-of-00031.parquet",
+        "train-00003-of-00031.parquet",
+        "train-00004-of-00031.parquet",
+        "train-00005-of-00031.parquet",
+        "train-00006-of-00031.parquet",
+        "train-00007-of-00031.parquet",
+        "train-00008-of-00031.parquet",
+        "train-00009-of-00031.parquet",
+        "train-00010-of-00031.parquet",
+        "train-00011-of-00031.parquet",
+        "train-00012-of-00031.parquet",
+        "train-00013-of-00031.parquet",
+        "train-00014-of-00031.parquet",
+        "train-00015-of-00031.parquet",
+        "train-00016-of-00031.parquet",
+        "train-00017-of-00031.parquet",
+        "train-00018-of-00031.parquet",
+        "train-00019-of-00031.parquet",
+        "train-00020-of-00031.parquet",
+        "train-00021-of-00031.parquet",
+        "train-00022-of-00031.parquet",
+        "train-00023-of-00031.parquet",
+        "train-00024-of-00031.parquet",
+        "train-00025-of-00031.parquet",
+        "train-00026-of-00031.parquet",
+        "train-00027-of-00031.parquet",
+        "train-00028-of-00031.parquet",
+        "train-00029-of-00031.parquet",
+        "train-00030-of-00031.parquet"
+      ],
+      "files": 31,
+      "rows": 19479
+    },
+    "validation": {
+      "bytes": 1426397340,
+      "file_names": [
+        "validation-00000-of-00003.parquet",
+        "validation-00001-of-00003.parquet",
+        "validation-00002-of-00003.parquet"
+      ],
+      "files": 3,
+      "rows": 1852
+    }
+  },
+  "timestamp_utc": "20260605T131510Z",
+  "total_bytes": 18207073052,
+  "total_files": 38
+}

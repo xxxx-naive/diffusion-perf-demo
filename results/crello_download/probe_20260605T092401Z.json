@@ -1,0 +1,34 @@
+{
+  "repo": "cyberagent/crello",
+  "revision": "main",
+  "endpoint": "https://huggingface.co",
+  "head_status": 200,
+  "head_error": null,
+  "head_elapsed_s": 0.49837081134319305,
+  "metadata_elapsed_s": 0.4873117655515671,
+  "parquet_by_split": {
+    "test": {
+      "count": 4,
+      "bytes": 1551056855
+    },
+    "train": {
+      "count": 31,
+      "bytes": 15229618857
+    },
+    "validation": {
+      "count": 3,
+      "bytes": 1426397340
+    }
+  },
+  "timestamp_utc": "20260605T092401Z",
+  "env": {
+    "python": "3.10.20",
+    "platform": "Linux-5.15.0-105-generic-x86_64-with-glibc2.31",
+    "huggingface_hub": "1.17.0",
+    "datasets": "not_importable: No module named 'datasets'",
+    "torch": "2.11.0+cu128",
+    "torch_cuda": "12.8",
+    "cuda_device_count": 6,
+    "gpu_name": "NVIDIA A100-SXM4-80GB"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "args": {
+    "batch_size": 1,
+    "center_crop": false,
+    "device": "cuda",
+    "env_json": "results/train/input_pipeline/dataloader_probe_cuda_env.json",
+    "image_interpolation_mode": "lanczos",
+    "measure_batches": 200,
+    "model_id": "~/.cache/modelscope/hub/models/AI-ModelScope/stable-diffusion-v1-5",
+    "move_to_device": true,
+    "non_blocking": true,
+    "num_workers": [
+      0,
+      4
+    ],
+    "output_csv": "results/train/input_pipeline/dataloader_probe_cuda_raw.csv",
+    "persistent_workers": true,
+    "pin_memory": true,
+    "random_flip": false,
+    "resolution": 512,
+    "shuffle": true,
+    "summary_json": "results/train/input_pipeline/dataloader_probe_cuda_summary.json",
+    "train_data_dir": "data/crello_lora/pilot/train",
+    "warmup_batches": 20
+  },
+  "raw_csv": "results/train/input_pipeline/dataloader_probe_cuda_raw.csv",
+  "summaries": [
+    {
+      "batches_s": 131.71517216374988,
+      "config_id": "workers0",
+      "count": 200,
+      "mean_s": 0.007592139793559909,
+      "median_s": 0.007400307804346085,
+      "num_examples": 256,
+      "num_workers": 0,
+      "p90_s": 0.009773381054401398,
+      "p99_s": 0.013123683631420135,
+      "std_s": 0.0017149052591634692
+    },
+    {
+      "batches_s": 295.09634876396905,
+      "config_id": "workers4",
+      "count": 200,
+      "mean_s": 0.0033887237310409545,
+      "median_s": 0.0013172021135687828,
+      "num_examples": 256,
+      "num_workers": 4,
+      "p90_s": 0.009871779009699821,
+      "p99_s": 0.01572713628411293,
+      "std_s": 0.0038896054530163215
+    }
+  ]
+}
